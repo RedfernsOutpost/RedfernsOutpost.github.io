@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filters, blocking and reporting · Bracken guide</title>
+<style>
+:root { color-scheme: light dark; --accent: #2E6B48; --bg: #FBFAF6; --text: #1C211E; --muted: #5F6A63;
+        --card: #F1EFE7; --line: #E2DFD4; }
+@media (prefers-color-scheme: dark) {
+  :root { --accent: #6DBE8A; --bg: #111613; --text: #E8ECE8; --muted: #9AA59E; --card: #1A211D; --line: #26302A; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+       font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 22px 64px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+header img { width: 44px; height: 44px; border-radius: 10px; }
+header a { color: var(--text); text-decoration: none; font-weight: 700; font-size: 20px; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 18px; }
+h2 { font-size: 22px; margin: 34px 0 8px; }
+h3 { font-size: 18px; margin: 26px 0 6px; }
+a { color: var(--accent); }
+code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--card);
+       padding: 1px 5px; border-radius: 5px; }
+li { margin: 4px 0; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<header><img src="bracken-logo.png" alt=""><a href="index.html">Bracken</a></header>
+<p><a href="index.html">‹ All guide pages</a></p>
+<h1>Filters, blocking and reporting</h1>
+<h2>Filters</h2>
+<p>Filters hide posts on this device only. Find them in Settings › Filters.</p>
+<ul><li><strong>Keywords</strong>: hides posts whose title, text or link contains any of the words you add. Capital letters don't matter.</li><li><strong>Instances</strong>: hides posts from communities and people on the instances you add.</li></ul>
+<p>Settings › Feed &amp; Content can also hide posts from bots and collapse comments from bots.</p>
+<h2>Blocking</h2>
+<p>Blocking is stronger than filtering. It's saved to your account on your instance, so it applies wherever you use that account.</p>
+<ul><li><strong>Block a person</strong>: open the menu on one of their posts or comments, or on their profile.</li><li><strong>Block a community</strong>: open the menu on one of its posts, or on the community.</li><li><strong>Block an instance</strong>: hides every community hosted there.</li></ul>
+<p>See and undo your blocks in Settings › Privacy &amp; Security › Blocking.</p>
+<p>When you block someone, you stop seeing their posts and comments. They can still see your profile, and Lemmy stops them from sending you messages.</p>
+<h2>Reporting</h2>
+<p>To report a post, comment or message that breaks the rules, open its menu and choose <strong>Report</strong>. Reports go to the community's moderators and your instance's admins. Say briefly what the problem is.</p>
+<footer>Bracken for Lemmy, by Redfern's Outpost.</footer>
+</main>
+</body>
+</html>

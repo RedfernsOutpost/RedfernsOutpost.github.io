@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Inbox and messages · Bracken guide</title>
+<style>
+:root { color-scheme: light dark; --accent: #2E6B48; --bg: #FBFAF6; --text: #1C211E; --muted: #5F6A63;
+        --card: #F1EFE7; --line: #E2DFD4; }
+@media (prefers-color-scheme: dark) {
+  :root { --accent: #6DBE8A; --bg: #111613; --text: #E8ECE8; --muted: #9AA59E; --card: #1A211D; --line: #26302A; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+       font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 22px 64px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+header img { width: 44px; height: 44px; border-radius: 10px; }
+header a { color: var(--text); text-decoration: none; font-weight: 700; font-size: 20px; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 18px; }
+h2 { font-size: 22px; margin: 34px 0 8px; }
+h3 { font-size: 18px; margin: 26px 0 6px; }
+a { color: var(--accent); }
+code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--card);
+       padding: 1px 5px; border-radius: 5px; }
+li { margin: 4px 0; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<header><img src="bracken-logo.png" alt=""><a href="index.html">Bracken</a></header>
+<p><a href="index.html">‹ All guide pages</a></p>
+<h1>Inbox and messages</h1>
+<h2>The inbox</h2>
+<p>The <strong>Inbox</strong> tab collects replies to your posts and comments, mentions of your name, and private messages. Use the tabs at the top to see just one kind.</p>
+<ul><li>The envelope button switches between unread items only and everything.</li><li>The checkmark button marks everything as read.</li><li>Swipe an item right to mark it read or unread, or left to reply.</li></ul>
+<h2>Notifications</h2>
+<p>Lemmy has no push notifications, so Bracken checks for new messages while it's open. Choose how often in Settings › Inbox &amp; Notifications, where you can also turn off the unread badge.</p>
+<h2>Private messages</h2>
+<p>Open someone's profile and tap <strong>Message</strong>, or reply from the inbox.</p>
+<p>Lemmy messages are <strong>not end to end encrypted</strong>. The admins of your instance and the other person's instance can read them. Don't send anything you'd want kept secret.</p>
+<p>If someone can't receive messages from you, for example because they've blocked you, Bracken tells you when you try to send.</p>
+<h2>Encrypted chat with Matrix</h2>
+<p>For private conversations, use <strong>Matrix</strong>, a separate chat network with end to end encryption.</p>
+<ul><li>If a person has added a Matrix ID to their profile, their <strong>Message</strong> button lets you choose between a Lemmy message and Matrix. Matrix opens in your Matrix app, such as Element.</li><li>To let people reach you on Matrix, add your Matrix ID (it looks like <code>@name:matrix.org</code>) in Settings › Account Settings › Encrypted Chat. Your Matrix ID is public.</li></ul>
+<footer>Bracken for Lemmy, by Redfern's Outpost.</footer>
+</main>
+</body>
+</html>

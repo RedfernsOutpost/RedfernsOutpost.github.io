@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Getting started · Bracken guide</title>
+<style>
+:root { color-scheme: light dark; --accent: #2E6B48; --bg: #FBFAF6; --text: #1C211E; --muted: #5F6A63;
+        --card: #F1EFE7; --line: #E2DFD4; }
+@media (prefers-color-scheme: dark) {
+  :root { --accent: #6DBE8A; --bg: #111613; --text: #E8ECE8; --muted: #9AA59E; --card: #1A211D; --line: #26302A; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text);
+       font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 32px 22px 64px; }
+header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+header img { width: 44px; height: 44px; border-radius: 10px; }
+header a { color: var(--text); text-decoration: none; font-weight: 700; font-size: 20px; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 18px; }
+h2 { font-size: 22px; margin: 34px 0 8px; }
+h3 { font-size: 18px; margin: 26px 0 6px; }
+a { color: var(--accent); }
+code { font: 0.9em ui-monospace, SFMono-Regular, Menlo, monospace; background: var(--card);
+       padding: 1px 5px; border-radius: 5px; }
+li { margin: 4px 0; }
+footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+<header><img src="bracken-logo.png" alt=""><a href="index.html">Bracken</a></header>
+<p><a href="index.html">‹ All guide pages</a></p>
+<h1>Getting started</h1>
+<h2>What Lemmy is</h2>
+<p>Lemmy is a link and discussion site like Reddit, but nobody owns all of it. It's made of many independent servers called <strong>instances</strong>, run by volunteers. Each instance hosts its own communities, and the instances talk to each other, so an account on one lets you read, vote and comment almost everywhere.</p>
+<p>Bracken is an app for Lemmy. It isn't an instance: your account lives on the instance you sign up with.</p>
+<h2>Logging in</h2>
+<ol><li>Tap <strong>Log In</strong> on the welcome screen, or go to Settings › <strong>Log In or Add Account</strong>.</li><li>Enter your instance, for example <code>lemmy.world</code>. Tap the list button beside the field to pick from popular instances.</li><li>Enter your username or email and your password, then tap <strong>Log In</strong>.</li><li>If your account uses two factor authentication, Bracken asks for the code next.</li></ol>
+<p>Bracken sends your password only to your instance, keeps just the session it gets back, and never stores your password.</p>
+<h2>Making an account</h2>
+<p>Tap <strong>Create an Account on</strong> your chosen instance. Bracken opens that instance's sign up page in the browser, because every instance has its own rules. Some approve new accounts by hand, which can take a day or two. When your account is ready, come back and log in.</p>
+<h2>Browsing without an account</h2>
+<p>Tap <strong>Browse as Guest</strong> to read any instance without logging in. Guests can read everything public, but can't vote, comment or subscribe. To read a different instance as a guest, open the account menu and choose <strong>Change Guest Instance</strong>.</p>
+<h2>More than one account</h2>
+<p>Tap your name at the top left of the Feeds screen to open the account menu. From there you can:</p>
+<ul><li>switch between accounts, or to guest browsing</li><li>add another account</li><li>sign out of an account: swipe it to the left (on a Mac, right click it)</li><li>drag accounts into the order you like</li></ul>
+<footer>Bracken for Lemmy, by Redfern's Outpost.</footer>
+</main>
+</body>
+</html>
