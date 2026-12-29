@@ -45,9 +45,15 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <ul><li>Tap a comment to collapse it and its replies. Tap again to expand. You can turn this off in Settings › Feed &amp; Content.</li><li>Touch and hold a comment for more actions, like collapsing the whole thread, copying text or reporting.</li><li>The round button at the bottom right jumps to the next top level comment.</li><li>Change the comment order with the sort button above the comments.</li></ul>
 <h2>Images and video</h2>
 <p>Tap an image to see it full screen. Pinch to zoom, and swipe down to close it.</p>
+<p>Tap a video to play it full screen. Some instances' servers can't stream video, so Bracken downloads those first and shows <strong>Loading video…</strong> for a moment. WebM videos can't play on iPhone or iPad; Bracken says so and offers to open them in your browser.</p>
 <p><strong>Data Saver</strong> loads smaller images and waits for a tap before loading full size ones. <strong>Autoplay Videos</strong> can play always, only on WiFi, or never. Both are in Settings › Feed &amp; Content.</p>
 <h2>Sensitive content</h2>
 <p>Posts marked NSFW (not safe for work) are hidden until you turn on <strong>Show NSFW Content</strong> in Settings › Feed &amp; Content. Their images stay blurred until you tap them, unless you turn blurring off.</p>
+<p>Settings › Account Settings has a Show NSFW Content switch of its own. That one is saved to your Lemmy account and used by your instance's website and other apps. Bracken goes by the switch in Feed &amp; Content, so NSFW posts stay hidden in Bracken until you turn that one on.</p>
+<h2>Spores</h2>
+<p>Spores are Bracken's version of karma: the scores of everything someone has posted and commented, added up. (Bracken ferns spread by spores.) Lemmy doesn't keep this total, so Bracken counts it.</p>
+<ul><li><strong>Your own spores</strong> show on your profile and update every few hours.</li><li><strong>Someone else's</strong>: tap <strong>Count Spores</strong> on their profile. Bracken asks their home instance, which knows everything they've posted, so the number is close to their real total. If their instance doesn't answer, Bracken counts what your instance can see and says so in the ⓘ next to the number.</li></ul>
+<p>Other people's counts are never saved, so Bracken keeps no record of whose profiles you looked at. Counting asks their instance directly, which can see your IP address, the same as when an image hosted there loads.</p>
 <footer>Bracken for Lemmy, by Redfern's Outpost.</footer>
 </main>
 </body>

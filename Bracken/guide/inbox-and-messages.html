@@ -37,6 +37,10 @@ footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--line);
 <ul><li>The envelope button switches between unread items only and everything.</li><li>The checkmark button marks everything as read.</li><li>Swipe an item right to mark it read or unread, or left to reply.</li></ul>
 <h2>Notifications</h2>
 <p>Lemmy has no push notifications, so Bracken checks for new messages while it's open. Choose how often in Settings › Inbox &amp; Notifications, where you can also turn off the unread badge.</p>
+<p>On iPhone and iPad, turn on <strong>Notify When Closed</strong> in the same place to hear about new replies, mentions and messages while Bracken is closed. iOS wakes Bracken now and then to check, from a few times an hour to a few times a day depending on how you use your phone, so notifications aren't instant. Bracken checks every account you're signed in to, talks straight to your instances, and puts the unread count on its app icon. Tap a notification to open the Inbox for that account.</p>
+<p>Under the switch, <strong>Last checked while closed</strong> shows when iOS last woke Bracken. If it still says "not yet" after a day, check these:</p>
+<ul><li>Background App Refresh is on for Bracken in iPhone Settings › Apps › Bracken.</li><li>Low Power Mode is off. It pauses background checks for every app.</li><li>You didn't swipe Bracken away in the app switcher. iOS stops waking an app you closed that way until you open it again, so leave Bracken in the background.</li></ul>
+<p>New iOS apps get woken rarely at first. The more you use Bracken, the more often iOS checks.</p>
 <h2>Private messages</h2>
 <p>Open someone's profile and tap <strong>Message</strong>, or reply from the inbox.</p>
 <p>Lemmy messages are <strong>not end to end encrypted</strong>. The admins of your instance and the other person's instance can read them. Don't send anything you'd want kept secret.</p>
